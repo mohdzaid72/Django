@@ -16,7 +16,10 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-
+from accounts.views import * #importing the views from account apps file to use its funcationality
 urlpatterns = [
+    path("",Home),
+    path("about/",About),
+    path("profile/",profile),
     path("admin/", admin.site.urls),
 ]
