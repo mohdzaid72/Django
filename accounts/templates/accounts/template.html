@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mohd Zaid | AI/ML Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #020617;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        header h1 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            margin-left: 20px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        .hero {
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            color: #38bdf8;
+        }
+
+        .hero p {
+            margin-top: 20px;
+            font-size: 18px;
+            max-width: 700px;
+            margin-inline: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #38bdf8;
+            color: #0f172a;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #38bdf8;
+        }
+
+        .skills-grid, .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: #334155;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mohd Zaid</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>AI / ML Engineer | Generative AI Enthusiast</h2>
+    <p>
+        Innovative AI/ML enthusiast skilled in Generative AI, Agentic AI, RAG pipelines, 
+        Multi-Agent Systems, and LLM integration. Passionate about building production-ready AI systems.
+    </p>
+    <a href="#contact" class="btn">Hire Me</a>
+</section>
+
+<section id="about">
+    <h3>About Me</h3>
+    <p>
+        I am a B.Tech Computer Science graduate (2025) from RIT Roorkee affiliated to Uttarakhand Technical University.
+        I specialize in building AI-powered systems using LangChain, LangGraph, vector databases, 
+        FastAPI, and cloud platforms like AWS/GCP/Azure.
+        I enjoy rapid prototyping and developing end-to-end AI pipelines.
+    </p>
+</section>
+
+<section id="skills">
+    <h3>Skills</h3>
+    <div class="skills-grid">
+        <div class="card">
+            <h4>Generative AI</h4>
+            <ul>
+                <li>LangChain, LangGraph, LangSmith</li>
+                <li>RAG Pipelines</li>
+                <li>Vector Databases (FAISS, Pinecone, Chroma)</li>
+                <li>Prompt Engineering</li>
+                <li>LLM Integration</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h4>Machine Learning</h4>
+            <ul>
+                <li>Regression & Classification</li>
+                <li>Clustering & PCA</li>
+                <li>CNN, RNN, Transformers</li>
+                <li>Model Evaluation Metrics</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h4>MLOps & Deployment</h4>
+            <ul>
+                <li>MLflow, DVC</li>
+                <li>Docker & Kubernetes</li>
+                <li>FastAPI, Flask</li>
+                <li>AWS / GCP / Azure</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h3>Projects</h3>
+    <div class="projects-grid">
+
+        <div class="card">
+            <h4>AI Chatbot with Token Streaming</h4>
+            <p>Interactive chatbot with token-by-token streaming, conversation memory, and multi-turn dialogue using LangGraph & HuggingFace LLMs.</p>
+        </div>
+
+        <div class="card">
+            <h4>YouTube Q&A RAG System</h4>
+            <p>AI chatbot that answers questions from YouTube video content using LangChain, FAISS, embeddings, and LLMs.</p>
+        </div>
+
+        <div class="card">
+            <h4>TalentLens by NLP</h4>
+            <p>Resume analysis tool that extracts skills, recommends career paths, provides resume score, and admin dashboard visualization.</p>
+        </div>
+
+        <div class="card">
+            <h4>Movie Recommendation System</h4>
+            <p>Recommendation engine using CountVectorizer & KNN to suggest movies based on user preferences.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="education">
+    <h3>Education</h3>
+    <div class="card">
+        <h4>B.Tech in Computer Science (2021-2025)</h4>
+        <p>RIT Roorkee | CGPA: 7.2</p>
+        <p>Affiliated to Uttarakhand Technical University, Dehradun</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h3>Contact</h3>
+    <p>📍 Bazpur, Uttarakhand, India</p>
+    <p>📞 +91 7078119980</p>
+    <p>📧 mohdzaidonly@gmail.com</p>
+    <p>
+        GitHub | LinkedIn
+    </p>
+</section>
+
+<footer>
+    © 2026 Mohd Zaid | AI/ML Portfolio
+</footer>
+
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
